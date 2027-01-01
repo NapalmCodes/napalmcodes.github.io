@@ -2,7 +2,7 @@ baseUrl: https://shawn.vause.us
 languageCode: en-us
 title: Shawn Vause - Shawn Vause's Blog
 pagination:
-  pagerSize: 5
+  pagerSize: 5 
 
 languages:
   en:
